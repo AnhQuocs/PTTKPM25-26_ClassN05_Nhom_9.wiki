@@ -1,13 +1,13 @@
 Welcome to the PTTKPM25-26_ClassN05_Nhom_9 wiki!
 
-Thành viên:
-1. Hà Mạnh Long_MSSV: 23010390
+# Thành viên:
+1. Hà Mạnh Long MSSV: 23010390
 2. Bùi Anh Quốc MSSV: 23010328
 
 # Project: 
 - Nội dung: Xây dựng ứng dụng hiến máu nhân đạo.
 - Yêu cầu: 
-1. Actors (Vai trò)
+## 1. Actors (Vai trò)
 - Người hiến máu:
   + Đăng nhập/Đăng ký hiến máu.
   + Hủy đăng ký.
@@ -29,7 +29,7 @@ Thành viên:
   + Gửi thông báo nhắc nhở trước lịch hẹn.
   + Lưu trữ và backup dữ liệu.
 
-2. Tổng quan hệ thốngthống
+## 2. Tổng quan hệ thống
 - Mục tiêu hệ thống:
   + Kết nối người hiến máu, nhân viên y tế và ban tổ chức.
   + Hỗ trợ quy trình đăng ký, quản lý, nhắc nhở và lưu trữ lịch sử.
@@ -46,7 +46,7 @@ Thành viên:
   + Người dùng có thiết bị kết nối Internet.
   + Người hiến máu cung cấp thông tin chính xác khi đăng ký.
 
-3. Yêu cầu chức năng (Functional Requirements)
+## 3. Yêu cầu chức năng (Functional Requirements)
 - Hệ thống cho phép người hiến máu tạo tài khoản và đăng ký hiến máu trong các sự kiện còn chỗ.
 - Người hiến máu có thể hủy đăng ký trong thời gian cho phép.
 - Nhân viên y tế có thể quản lý danh sách đăng ký, xác nhận và cập nhật trạng thái hiến máu.
@@ -54,7 +54,7 @@ Thành viên:
 - Hệ thống gửi thông báo nhắc nhở trước lịch hiến máu ít nhất 1 ngày.
 - Hệ thống cho phép người hiến máu tra cứu lịch sử hiến máu của bản thân.
 
-4. Yêu cầu phi chức năng (Non-functional Requirements)
+## 4. Yêu cầu phi chức năng (Non-functional Requirements)
 - Bảo mật: Bảo vệ thông tin cá nhân và y tế, xác thực đăng nhập an toàn.
 - Hiệu năng: Thời gian phản hồi tra cứu sự kiện ≤ 2 giây.
 - Sẵn sàng: Hệ thống hoạt động ổn định, có thể phục vụ ≥ 500 người dùng cùng lúc.
@@ -63,6 +63,6 @@ Thành viên:
 - Bảo toàn dữ liệu: Sao lưu định kỳ và khôi phục nhanh khi có sự cố.
 - Khả năng truy cập: Hỗ trợ đa ngôn ngữ (Việt – Anh).
 
-5. Biểu đồ UseCase
+## 5. Biểu đồ UseCase
 
 <img width="1249" height="770" alt="Sơ đồ UseCase" src="https://github.com/user-attachments/assets/9c64d959-737c-44b6-bc33-f7c149183c04" />
