@@ -76,7 +76,7 @@
 ---
 
 ### 5. Biểu đồ Use Case
-<img width="1249" height="770" alt="Sơ đồ UseCase" src="https://github.com/user-attachments/assets/1f4f8547-dff4-4a1d-a952-560948bd8120" />
+<img width="1249" height="770" alt="Sơ đồ UseCase" src="https://github.com/user-attachments/assets/281afe11-c6ea-4d36-9e4f-2a79fa2bea63" />
 
 ---
 
