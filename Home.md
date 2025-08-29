@@ -65,4 +65,4 @@ Welcome to the PTTKPM25-26_ClassN05_Nhom_9 wiki!
 
 ## 5. Biểu đồ UseCase
 
-<img width="1249" height="770" alt="Sơ đồ UseCase" src="https://github.com/user-attachments/assets/9c64d959-737c-44b6-bc33-f7c149183c04" />
+<img width="1249" height="770" alt="Sơ đồ UseCase" src="https://github.com/user-attachments/assets/1f4f8547-dff4-4a1d-a952-560948bd8120" />
